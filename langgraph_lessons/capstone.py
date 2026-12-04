@@ -568,7 +568,7 @@ def main():
     parser.add_argument(
         "command",
         choices=["start", "status", "approve", "reject"],
-    )
+    ) 
     parser.add_argument(
         "--thread",
         required=True,
